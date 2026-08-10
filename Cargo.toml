@@ -4,3 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+expect-test = "1.5.1"
+memchr = "2.8.3"
+unicode-ident = "1.0.24"
+unicode-properties = "0.1.4"
